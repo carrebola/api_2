@@ -2,7 +2,8 @@ import equiposRouter from "./enrudatores/equipos.js"
 import dotenv from "dotenv"
 import express from "express"
 import cors from "cors"
-cors.config()
+
+app.use(cors())
 
 const app = express()
 
